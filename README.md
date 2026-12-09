@@ -1,0 +1,2 @@
+# amolaty
+Our little site 💖
